@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Сравнение трёх габаритных вариантов вендингового автомата в одном масштабе.">
+<title>Сравнение корпусов в 3D</title>
+<link rel="stylesheet" href="viewer.css">
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<main>
+<header>
+<nav><a href="../index.html">Демонстрация автомата</a><a href="../specifications.html">Таблица без 3D</a></nav>
+<h1>Три корпуса в одном масштабе</h1>
+<p>Поверните все варианты одновременно. Цветная оболочка показывает габариты корпуса; детали механизма и выступающие части не моделируются.</p>
+</header>
+<noscript><p>Для вращения нужен JavaScript. <a href="../specifications.html">Сравнить корпуса по таблице</a>.</p></noscript>
+<div id="interactive" hidden>
+<fieldset>
+<legend>Обзор</legend>
+<div class="presets">
+<button type="button" data-yaw="0" data-tilt="0">Спереди</button>
+<button type="button" data-yaw="36" data-tilt="22">Под углом</button>
+<button type="button" data-yaw="90" data-tilt="0">Справа</button>
+<button type="button" data-yaw="0" data-tilt="90">Сверху</button>
+</div>
+<div class="sliders">
+<label>Поворот, ° <output id="yaw-value" for="yaw">36</output><input type="range" id="yaw" min="-180" max="180" value="36"></label>
+<label>Взгляд сверху, ° <output id="tilt-value" for="tilt">22</output><input type="range" id="tilt" min="0" max="90" value="22"></label>
+</div>
+</fieldset>
+<section id="cards" class="cards" aria-label="Габариты трёх корпусов"></section>
+<aside>
+<h2>Транспортный проём 900 × 2000 мм</h2>
+<p>При заданной упаковке проходит только компактный вариант. Это расчёт исходного проекта для конкретных условий, не правило для любого маршрута.</p>
+</aside>
+</div>
+</main>
+</body>
+</html>

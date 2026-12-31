@@ -1,0 +1,11 @@
+{
+  "name": "beach-vending-viewer-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
